@@ -289,7 +289,6 @@ final class LoginManagerTest extends TestCase
 
         // verify the IP session exists in the cache
         $issuer = $this->sessionIssuer;
-        self::assertNotNull($issuer, 'makeLoginManager() should have built a session issuer.');
         $reflection = new ReflectionProperty(SessionIssuer::class, 'sessionCache');
         $sessionCache = $reflection->getValue($issuer);
         self::assertTrue($sessionCache->hasItem('ip_1.2.3.4'));

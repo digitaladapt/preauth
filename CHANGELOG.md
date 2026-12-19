@@ -54,6 +54,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   code so the endpoint cannot be used for enumeration.
 
 ### Changed
+- **Dependencies: security advisories cleared.** `composer audit` reported 91
+  advisories across 18 packages; it now reports none, all resolved within the
+  existing constraints: `web-auth/webauthn-lib` 5.3.9 → 5.3.19 (with the
+  COSE/CBOR/PKI libraries it pulls), `spomky-labs/otphp` 11.6.0, Symfony
+  8.1.15/8.1.14 patches, and the dev tools to their latest. No application code
+  changed; PHPStan 2.4's stricter checks dropped one stale baseline entry and
+  one redundant `assertNotNull` in a test.
 - **Session issuing extracted into `SessionIssuer`** — `LoginManager`
   previously built the session cookie itself. Both login paths now share one
   implementation, so a passkey login and a code login set an identical cookie;
