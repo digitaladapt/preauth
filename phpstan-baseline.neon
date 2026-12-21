@@ -541,12 +541,6 @@ parameters:
 			path: tests/Unit/Service/BackupCodeManagerTest.php
 
 		-
-			message: '#^Call to an undefined method App\\Service\\BackupCodeInterface\:\:method\(\)\.$#'
-			identifier: method.notFound
-			count: 20
-			path: tests/Unit/Service/LoginManagerTest.php
-
-		-
 			message: '#^Class App\\Tests\\Unit\\Service\\LoginManagerTest has an uninitialized property \$backupCodeManager\. Give it default value or assign it in the constructor\.$#'
 			identifier: property.uninitialized
 			count: 1
